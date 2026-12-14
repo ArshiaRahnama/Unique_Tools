@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; script-src 'self'">
+<title>Unique Tools</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img src="assets/logo.png" alt=""><span>Unique Tools</span></div>
+  <nav class="menus" id="menus" aria-label="Menu"></nav>
+  <div class="actions">
+    <button id="btnOpen" class="primary" data-i="btn.open"></button>
+    <button id="btnReplace" data-i="btn.replace"></button>
+    <button id="btnExport" data-i="btn.export"></button>
+    <button id="btnSave" data-i="btn.save"></button>
+    <div class="seg" role="group" data-it="lang.label">
+      <button id="langEn" aria-pressed="true">EN</button>
+      <button id="langFa" aria-pressed="false">فا</button>
+    </div>
+  </div>
+</header>
+
+<section id="home" class="home">
+  <div class="home-bg" aria-hidden="true"></div>
+  <div class="home-inner">
+    <div class="hero">
+      <div class="logo-wrap"><div class="ring"></div><img src="assets/logo.png" alt=""></div>
+      <h1 class="title">Unique Tools</h1>
+      <p class="tag" data-i="app.tag"></p>
+      <div class="date-chip">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+        <span id="dateText"></span>
+      </div>
+    </div>
+
+    <div class="cards">
+      <button class="card-btn" id="hOpen">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
+        <span class="ct"><strong data-i="home.open"></strong><small data-i="home.openDesc"></small></span>
+        <kbd>Ctrl+O</kbd>
+      </button>
+      <button class="card-btn" id="hGta">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></span>
+        <span class="ct"><strong data-i="home.gta"></strong><small data-i="home.gtaDesc"></small></span>
+        <kbd>GTA V</kbd>
+      </button>
+      <button class="card-btn" id="hFolder">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h3l2 2h9a2 2 0 0 1 2 2v1H3z"/><path d="M3 10h18l-1.5 8a2 2 0 0 1-2 1.6H6.5a2 2 0 0 1-2-1.6z"/></svg></span>
+        <span class="ct"><strong data-i="home.folder"></strong><small data-i="home.folderDesc"></small></span>
+        <kbd>Ctrl+Shift+O</kbd>
+      </button>
+    </div>
+
+    <div class="lower">
+      <section class="panel">
+        <div class="ph"><h2 data-i="home.recent"></h2><button id="recentClear" class="mini hidden" data-i="home.clear"></button></div>
+        <ul id="recent" class="recent"></ul>
+        <p id="recentEmpty" class="note" data-i="home.noRecent"></p>
+      </section>
+      <section class="panel">
+        <div class="ph"><h2 data-i="home.formats"></h2></div>
+        <div class="chips">
+          <span class="chip g">YTD</span><span class="chip g">YDD</span><span class="chip g">YDR</span><span class="chip g">YFT</span><span class="chip g">YPT</span>
+          <span class="chip">DDS</span><span class="chip">PNG</span><span class="chip">JPG</span><span class="chip">BMP</span><span class="chip">WebP</span>
+        </div>
+        <p class="note" data-i="home.drop"></p>
+      </section>
+    </div>
+
+    <div class="links">
+      <button class="link" data-url="https://arshiahub.ir/Tools">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>
+        <span><small data-i="home.website"></small><strong dir="ltr">arshiahub.ir/Tools</strong></span>
+      </button>
+      <button class="link" data-url="https://github.com/ArshiaRahnama">
+        <svg viewBox="0 0 16 16" class="fill" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        <span><small data-i="home.github"></small><strong dir="ltr">ArshiaRahnama</strong></span>
+      </button>
+      <button class="link" data-url="https://github.com/ArshiaRahnama">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+        <span><small data-i="home.dev"></small><strong dir="ltr">Arshia Rahnama</strong></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<main class="main hidden" id="main">
+  <aside class="side">
+    <div class="search"><input id="filter" type="search" data-ip="ph.filter" spellcheck="false"></div>
+    <div class="row head" id="head">
+      <button data-k="name" data-i="col.name"></button><button data-k="bytes" data-i="col.size"></button><button data-k="levels" data-i="col.levels"></button><button data-k="format" data-i="col.format"></button>
+    </div>
+    <div id="list" class="rows"></div>
+    <div id="listEmpty" class="empty-note" data-i="list.empty"></div>
+  </aside>
+
+  <section class="stage-wrap">
+    <div class="toolbar">
+      <div class="group" id="chans">
+        <button data-ch="r" class="on ch-r" title="Red (1)">R</button>
+        <button data-ch="g" class="on ch-g" title="Green (2)">G</button>
+        <button data-ch="b" class="on ch-b" title="Blue (3)">B</button>
+        <button data-ch="a" class="on ch-a" title="Alpha (4)">A</button>
+      </div>
+      <div class="group">
+        <label for="mip" data-i="tb.mip"></label>
+        <select id="mip"></select>
+      </div>
+      <div class="group">
+        <button id="zOut" data-it="tb.zoomOut">&minus;</button>
+        <button id="zFit" data-i="tb.fit"></button>
+        <button id="z100" data-it="tb.actual">100%</button>
+        <button id="zIn" data-it="tb.zoomIn">+</button>
+      </div>
+      <div class="group">
+        <button id="tTile" data-i="tb.tile"></button>
+      </div>
+      <div class="group" id="bgs">
+        <button data-bg="checker" class="on sw sw-checker" data-it="tb.checker"></button>
+        <button data-bg="dark" class="sw sw-dark" data-it="tb.dark"></button>
+        <button data-bg="light" class="sw sw-light" data-it="tb.light"></button>
+      </div>
+    </div>
+
+    <div id="stage" class="stage bg-checker">
+      <canvas id="cv"></canvas>
+      <div id="msg" class="msg hidden"></div>
+    </div>
+  </section>
+
+  <aside class="props" id="props">
+    <h2 data-i="pr.title"></h2>
+    <dl id="pl"></dl>
+    <h2 data-i="pr.hist"></h2>
+    <canvas id="hist" width="236" height="84"></canvas>
+  </aside>
+</main>
+
+<footer class="status">
+  <span id="sInfo"></span>
+  <span id="sPix"></span>
+  <span id="sZoom">100%</span>
+</footer>
+<div id="drop" class="drop"><img src="assets/logo.png" alt=""><h1 data-i="drop.title"></h1></div>
+<div id="toast" class="toast hidden"></div>
+<div id="modal" class="modal hidden"></div>
+<script src="src/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+{
+  "name": "unique-tools",
+  "version": "1.0.0",
+  "description": "Unique Tools - texture viewer and converter",
+  "main": "main.js",
+  "author": {
+    "name": "Arshia Rahnama",
+    "url": "https://github.com/ArshiaRahnama"
+  },
+  "license": "AGPL-3.0-or-later",
+  "homepage": "https://arshiahub.ir/Tools",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "app.uniquetools.studio",
+    "productName": "Unique Tools",
+    "files": [
+      "main.js",
+      "index.html",
+      "src/**",
+      "assets/**"
+    ],
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "icon": "assets/icon.ico",
+      "signAndEditExecutable": false
+    },
+    "portable": {
+      "artifactName": "UniqueTools-${version}-portable.exe"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArshiaRahnama/UniqueTools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ArshiaRahnama/UniqueTools/issues"
+  }
+}
