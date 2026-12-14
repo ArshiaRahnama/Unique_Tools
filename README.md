@@ -19,13 +19,13 @@ Unique Tools is a free and lightweight texture viewer, converter and **GTA V tex
 Open any texture, convert it with a couple of clicks, and edit the textures inside GTA V files (YTD, YDD, YDR, YFT and YPT) without any other tool.
 It is a single portable `.exe`: no installer, no account, no internet needed. Available in **English** and **Persian (فارسی)**.
 
-<!--
 ## 🖥️ Screenshot
 
-Add a screenshot to assets/screenshot.png, then remove the comment markers:
+<div align="center">
 
 ![Unique Tools](assets/screenshot.png)
--->
+
+</div>
 
 ## 🛡️ Features
 
@@ -135,3 +135,52 @@ Third-party components are listed in [NOTICE.txt](NOTICE.txt).
 ---
 
 <div dir="rtl">
+
+## 🇮🇷 فارسی
+
+**Unique Tools** یه برنامه‌ی رایگان و سبک واسه دیدن، تبدیل و ویرایش تکسچره، مخصوص ویندوز. یه **ویرایشگر تکسچر GTA V** هم داخلشه. ساخته‌ی **عرشیا رهنما**.
+
+بدون هیچ ابزار دیگه‌ای می‌تونی تکسچرهای داخل فایل‌های GTA V (‏YTD, YDD, YDR, YFT, YPT) رو باز کنی و ادیت کنی. برنامه فقط یه فایل `.exe` پرتابله: نصب نمی‌خواد، اکانت نمی‌خواد، اینترنت هم نمی‌خواد. رابطش هم **فارسیه** هم **انگلیسی**.
+
+<div align="center">
+
+![Unique Tools](assets/screenshot.png)
+
+</div>
+
+### ✨ امکانات
+
+**نمایشگر**
+- هر فایلی یا کل یه پوشه رو بنداز تو برنامه و تو لیست تکسچرها ببینش
+- کانال‌های R / G / B / A، همه‌ی مایپ‌ها، هیستوگرام و پیش‌نمایش تایل
+- اندازه‌ی متناسب، اندازه‌ی واقعی، زوم و حالت‌های پس‌زمینه (شطرنجی، تیره، روشن)
+
+**ویرایشگر GTA V**
+- باز کردن و ویرایش تکسچرهای داخل **YTD, YDD, YDR, YFT و YPT** (فرمت قدیمی PC)
+- جایگزین کردن تکسچر با یه فایل، یا وارد کردن یه پوشه که تکسچرها **با اسمشون** جایگزین بشن
+- اولین باری که یه فایل رو سیو کنی، خودکار یه نسخه‌ی پشتیبان `.bak` ساخته می‌شه
+
+**مبدل**
+- خروجی **PNG, JPG, WebP** و **DDS**
+- یه تکسچر یا کل لیست رو یکجا تبدیل کن، با تغییر اندازه، کیفیت و مایپ اگه خواستی
+- خروجی DDS با فرمت اصلی
+
+**ابزارهای تصویر**
+- فلیپ افقی / عمودی، چرخش ۹۰ درجه، معکوس کردن رنگ‌ها، فلیپ کانال سبز (واسه نرمال مپ)
+
+### 📥 دانلود
+
+آخرین نسخه‌ی پرتابل رو از [Releases](../../releases/latest) بگیر.
+
+> ویندوز (SmartScreen) ممکنه بار اول هشدار بده، چون برنامه امضای دیجیتال نداره.
+> روی **More info ← Run anyway** بزن. برنامه رو فقط از همین ریپو یا از https://arshiahub.ir/Tools دانلود کن.
+
+### 🤝 مشارکت
+
+باگ دیدی، ایده داشتی یا خواستی PR بزنی، خوش اومدی. راهنماش اینجاست: [CONTRIBUTING.md](CONTRIBUTING.md)
+
+### 📜 لایسنس
+
+برنامه با لایسنس **AGPL-3.0** منتشر شده. اسم «Unique Tools»، لوگو و آیکون جزو لایسنس نیستن؛ اگه نسخه‌ی خودت رو می‌سازی، یه اسم و لوگوی دیگه بذار.
+
+</div>
