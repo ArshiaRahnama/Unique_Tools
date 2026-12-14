@@ -1,28 +1,71 @@
+<div align="center">
+
+<img src="assets/logo.png" alt="Unique Tools logo" width="140">
+
 # Unique Tools
 
-Texture viewer, converter and GTA V texture editor for Windows.
-Available in English and Persian (فارسی).
+**Texture studio for games and the web**
 
-**Website:** https://arshiahub.ir/Tools
+[Website](https://arshiahub.ir/Tools) • [Download](../../releases/latest) • [Report a bug](../../issues)
 
-## Features
+</div>
 
+---
+
+## 🚀 What is Unique Tools?
+
+Unique Tools is a free and lightweight texture viewer, converter and **GTA V texture editor** for Windows, created by Arshia Rahnama.
+
+Open any texture, convert it with a couple of clicks, and edit the textures inside GTA V files (YTD, YDD, YDR, YFT and YPT) without any other tool.
+It is a single portable `.exe`: no installer, no account, no internet needed. Available in **English** and **Persian (فارسی)**.
+
+<!--
+## 🖥️ Screenshot
+
+Add a screenshot to assets/screenshot.png, then remove the comment markers:
+
+![Unique Tools](assets/screenshot.png)
+-->
+
+## 🛡️ Features
+
+**Viewer**
+- Drop any file, or a whole folder, and browse it in a texture list
+- View channels (R / G / B / A), every mip level, histogram and tile preview
+- Fit, actual size, zoom and background modes (checker, dark, light)
+
+**GTA V editor**
 - Open and edit textures inside **YTD, YDD, YDR, YFT and YPT** files (legacy PC format)
-- Read **DDS** (BC1–BC5 and uncompressed), **PNG, JPG, BMP** and **WebP**
+- Replace a texture from a file, or import a whole folder and match textures **by name**
+- Automatic `.bak` backup the first time you save a file
+
+**Converter**
 - Export to **PNG, JPG, WebP** and **DDS**
-- Replace textures, or import a whole folder and match textures by name
-- View channels (R/G/B/A), mip levels, histogram and tile preview
-- Batch convert, flip, rotate, invert colors, flip green channel
-- Automatic `.bak` backup the first time you save a GTA V file
+- Convert one texture or the whole list at once, with optional resize, quality and mip maps
+- Export DDS in the original format
 
-## Download
+**Image tools**
+- Flip horizontal / vertical, rotate 90°, invert colors, flip the green channel (normal maps)
 
-Get the latest portable `.exe` from the [Releases](../../releases/latest) page. No installation needed.
+## 📦 Supported formats
+
+| Type | Formats | Read | Write |
+| --- | --- | :---: | :---: |
+| GTA V containers | YTD, YDD, YDR, YFT, YPT | ✅ | ✅ |
+| DDS | BC1 – BC5 and uncompressed | ✅ | ✅ |
+| Images | PNG, JPG, BMP, WebP | ✅ | PNG, JPG, WebP |
+
+## 📥 Download
+
+Get the latest portable `.exe` from the Releases page.
+👉 [Download Unique Tools](../../releases/latest)
 
 > Windows SmartScreen may show a warning the first time because the app is not code-signed.
 > Click **More info → Run anyway**. Only download Unique Tools from this repository or from https://arshiahub.ir/Tools.
 
-## Run from source
+## 🔧 Run from source
+
+Requires Node.js 18 or newer.
 
 ```bash
 git clone https://github.com/ArshiaRahnama/UniqueTools.git
@@ -31,17 +74,48 @@ npm install
 npm start
 ```
 
-Build the portable exe:
+Build the portable exe (the result is in the `dist` folder):
 
 ```bash
 npm run dist
 ```
 
-The result is in the `dist` folder. Requires Node.js 18 or newer.
+## ⌨️ Keyboard shortcuts
 
-## Contributing
+Press `F1` inside the app to see this list.
 
-Bug reports and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+| Shortcut | Action |
+| --- | --- |
+| `Ctrl+O` | Open textures / GTA V files |
+| `Ctrl+Shift+O` | Open folder |
+| `Ctrl+S` | Save GTA V file |
+| `Ctrl+Shift+S` | Save GTA V file as |
+| `Ctrl+R` | Replace texture from file |
+| `Ctrl+E` | Export current |
+| `Ctrl+Shift+E` | Convert all |
+| `Ctrl+C` | Copy image |
+| `H` / `V` | Flip horizontal / vertical |
+| `R` | Rotate 90° |
+| `I` | Invert colors |
+| `G` | Flip green channel |
+| `Ctrl+Z` | Reset edits |
+| `1` `2` `3` `4` | Toggle R / G / B / A |
+| `F` / `0` | Fit / actual size |
+| `T` | Tile preview |
+| `P` | Properties panel |
+| `B` | Cycle background |
+| `↓` / `↑` | Next / previous texture |
+| `Delete` | Remove from list |
+| `Ctrl+Shift+L` | Switch language |
+
+## 🤝 Contributing
+
+Bug reports, ideas and pull requests are welcome.
+📖 Read the guide: 👉 [CONTRIBUTING.md](CONTRIBUTING.md)
+
+## 👤 Maintainer
+
+Unique Tools is created and maintained by **Arshia Rahnama** ([@ArshiaRahnama](https://github.com/ArshiaRahnama)).
 
 ## 📜 License
 
@@ -60,18 +134,4 @@ Third-party components are listed in [NOTICE.txt](NOTICE.txt).
 
 ---
 
-## معرفی (فارسی)
-
-Unique Tools یک نمایشگر، مبدل تکسچر و ادیتور تکسچر GTA V برای ویندوز است.
-
-- باز کردن و ویرایش تکسچرهای داخل فایل‌های YTD، YDD، YDR، YFT و YPT
-- خواندن DDS، PNG، JPG، BMP و WebP
-- خروجی PNG، JPG، WebP و DDS
-- جایگزینی تکسچر، وارد کردن پوشه بر اساس نام، نمایش کانال‌ها و مدل‌های مختلف mip
-- پشتیبانی از زبان فارسی و انگلیسی
-
-**دانلود:** نسخه‌ی portable را از بخش [Releases](../../releases/latest) بگیرید. اگر ویندوز هشدار SmartScreen داد، روی **More info ← Run anyway** بزنید (برنامه امضای دیجیتال ندارد). فقط از همین صفحه یا arshiahub.ir/Tools دانلود کنید.
-
-**اجرا از سورس:** `npm install` و بعد `npm start`. برای ساخت exe: `npm run dist`.
-
-**مجوز:** این پروژه متن‌باز و تحت مجوز AGPL-3.0 است. می‌توانید از آن استفاده کنید، کدش را بخوانید، تغییر دهید و منتشر کنید، به شرطی که نسخه‌ی شما هم با همین مجوز متن‌باز بماند و نام عرشیا رهنما به‌عنوان سازنده‌ی اصلی حفظ شود. نام «Unique Tools»، لوگو و آیکون شامل مجوز نیستند؛ اگر نسخه‌ی خودتان را می‌سازید، نام و لوگوی دیگری بگذارید.
+<div dir="rtl">
