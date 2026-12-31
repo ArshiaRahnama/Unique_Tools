@@ -1,51 +1,46 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Unique Tools logo" width="140">
+<img src="assets/logo.png" alt="Unique Tools logo" width="130">
 
 # Unique Tools
 
-**Texture studio for games and the web**
+**Your textures deserve better. ✨**
 
-[Website](https://arshiahub.ir/Tools) • [Download](../../releases/latest) • [Report a bug](../../issues)
+A free GTA V texture editor, viewer and converter for Windows.
+
+[**⬇️ Download**](../../releases/latest) • [Website](https://arshiahub.ir/Tools) • [Report a bug](../../issues) • [فارسی](#fa)
+
+![Unique Tools demo](assets/demo.gif)
 
 </div>
 
 ---
 
-## 🚀 What is Unique Tools?
+## 👋 Welcome
 
-Unique Tools is a free and lightweight texture viewer, converter and **GTA V texture editor** for Windows, created by Arshia Rahnama.
+Thank you for stopping by. Unique Tools was made for one simple reason: editing a texture should feel easy.
+Download one portable `.exe`, open your file, and get creative. No installer, no account, no internet needed.
 
-Open any texture, convert it with a couple of clicks, and edit the textures inside GTA V files (YTD, YDD, YDR, YFT and YPT) without any other tool.
-It is a single portable `.exe`: no installer, no account, no internet needed. Available in **English** and **Persian (فارسی)**.
+## 🎁 What you get
 
-## 🖥️ Screenshot
+| | |
+|---|---|
+| 🎮 **GTA V editor** | Edit textures inside YTD, YDD, YDR, YFT and YPT files (legacy PC format). |
+| 🔁 **Smart replace** | Swap one texture, or import a folder and match them by name. |
+| 🛟 **Peace of mind** | A `.bak` backup is made the first time you save a GTA V file. |
+| 🔍 **Sharp viewer** | R/G/B/A channels, mip levels, histogram and tile preview. |
+| 📤 **Batch converter** | PNG, JPG, WebP and DDS, one file or the whole list. |
+| 🎨 **Quick edits** | Flip, rotate, invert, and flip the green channel for normal maps. |
+| 🌍 **Two languages** | English and فارسی. |
 
-<div align="center">
+## 🚀 Start in three steps
 
-![Unique Tools](assets/screenshot.png)
+1. **Download** the latest `.exe` from [Releases](../../releases/latest).
+2. **Drop** a file or a whole folder into the window.
+3. **Edit and save.** That is it. Enjoy your coffee ☕
 
-</div>
-
-## 🛡️ Features
-
-**Viewer**
-- Drop any file, or a whole folder, and browse it in a texture list
-- View channels (R / G / B / A), every mip level, histogram and tile preview
-- Fit, actual size, zoom and background modes (checker, dark, light)
-
-**GTA V editor**
-- Open and edit textures inside **YTD, YDD, YDR, YFT and YPT** files (legacy PC format)
-- Replace a texture from a file, or import a whole folder and match textures **by name**
-- Automatic `.bak` backup the first time you save a file
-
-**Converter**
-- Export to **PNG, JPG, WebP** and **DDS**
-- Convert one texture or the whole list at once, with optional resize, quality and mip maps
-- Export DDS in the original format
-
-**Image tools**
-- Flip horizontal / vertical, rotate 90°, invert colors, flip the green channel (normal maps)
+> Windows SmartScreen may show a warning because the app is not code-signed.
+> Click **More info → Run anyway**. Please download only from this repository or [arshiahub.ir/Tools](https://arshiahub.ir/Tools).
 
 ## 📦 Supported formats
 
@@ -55,34 +50,12 @@ It is a single portable `.exe`: no installer, no account, no internet needed. Av
 | DDS | BC1 – BC5 and uncompressed | ✅ | ✅ |
 | Images | PNG, JPG, BMP, WebP | ✅ | PNG, JPG, WebP |
 
-## 📥 Download
+Converting also offers optional resize, quality and mip maps, and DDS can be exported in its original format.
 
-Get the latest portable `.exe` from the Releases page.
-👉 [Download Unique Tools](../../releases/latest)
+## ⌨️ Shortcuts for power users
 
-> Windows SmartScreen may show a warning the first time because the app is not code-signed.
-> Click **More info → Run anyway**. Only download Unique Tools from this repository or from https://arshiahub.ir/Tools.
-
-## 🔧 Run from source
-
-Requires Node.js 18 or newer.
-
-```bash
-git clone https://github.com/ArshiaRahnama/UniqueTools.git
-cd UniqueTools
-npm install
-npm start
-```
-
-Build the portable exe (the result is in the `dist` folder):
-
-```bash
-npm run dist
-```
-
-## ⌨️ Keyboard shortcuts
-
-Press `F1` inside the app to see this list.
+<details>
+<summary><b>Show all shortcuts</b> (or press <code>F1</code> in the app)</summary>
 
 | Shortcut | Action |
 | --- | --- |
@@ -108,31 +81,51 @@ Press `F1` inside the app to see this list.
 | `Delete` | Remove from list |
 | `Ctrl+Shift+L` | Switch language |
 
-## 🤝 Contributing
+</details>
 
-Bug reports, ideas and pull requests are welcome.
-📖 Read the guide: 👉 [CONTRIBUTING.md](CONTRIBUTING.md)
+## 💛 Enjoying it?
 
-## 👤 Maintainer
-
-Unique Tools is created and maintained by **Arshia Rahnama** ([@ArshiaRahnama](https://github.com/ArshiaRahnama)).
-
-## 📜 License
-
-Unique Tools - AGPL-3.0 License
-Copyright © 2026
-Developed by **Arshia Rahnama**
-
-> This software is free but without any warranty.
-> See the [GNU AGPL-3.0 License](LICENSE) for details.
-
-You can use, study, modify and share it, but any version you distribute must stay open source under the same license and keep the original copyright notices.
-
-The name "Unique Tools", the logo and the icon are **not** covered by the license.
-If you make your own version, please give it a different name and your own logo. See [TRADEMARK.md](TRADEMARK.md).
-Third-party components are listed in [NOTICE.txt](NOTICE.txt).
+A ⭐ takes two seconds and helps others find Unique Tools. Ideas and bug reports are always welcome in [Issues](../../issues).
 
 ---
 
+<a id="fa"></a>
+
 <div dir="rtl">
 
+## 🇮🇷 خوش اومدید
+
+تکسچرهای شما لیاقت یک ابزار خوب رو دارن! **Unique Tools** یک ویرایشگر، نمایشگر و مبدل رایگان تکسچر برای ویندوزه.
+
+- ویرایش تکسچر داخل فایل‌های YTD، YDD، YDR، YFT و YPT (فرمت Legacy نسخهٔ PC)
+- خروجی PNG، JPG، WebP و DDS، تکی یا گروهی
+- بدون نصب، بدون حساب کاربری و بدون نیاز به اینترنت
+- محیط فارسی و انگلیسی
+
+فایل رو از [بخش دانلود](../../releases/latest) بگیرید، بکشید و رها کنید، و لذت ببرید ☕
+اگه خوشتون اومد، یک ⭐ مهمون‌مون کنید.
+
+</div>
+
+---
+
+## 🔧 For developers
+
+Requires Node.js 18 or newer.
+
+```bash
+git clone https://github.com/ArshiaRahnama/Unique_Tools.git
+cd Unique_Tools
+npm install
+npm start        # run
+npm run dist     # build the portable exe into dist/
+```
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
+
+## 📜 License
+
+[AGPL-3.0](LICENSE) © 2026 **[Arshia Rahnama](https://github.com/ArshiaRahnama)**. Free to use and modify, without any warranty.
+Versions you distribute must stay open source under the same license and keep the copyright notices.
+The name, logo and icon are not covered by the license, see [TRADEMARK.md](TRADEMARK.md).
+Third-party components are listed in [NOTICE.txt](NOTICE.txt).
