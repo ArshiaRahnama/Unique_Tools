@@ -2,9 +2,9 @@
 
 <img src="assets/logo.png" alt="Unique Tools logo" width="130">
 
-# Unique Tools
+# Unique Tools — GTA V texture editor and DDS converter for Windows
 
-**Your textures deserve better. ✨**
+**View and edit YTD, YDD, YDR, YFT and YPT textures from GTA V Legacy on PC.**
 
 A free GTA V texture editor, viewer and converter for Windows.
 
@@ -82,6 +82,18 @@ Converting also offers optional resize, quality and mip maps, and DDS can be exp
 | `Ctrl+Shift+L` | Switch language |
 
 </details>
+
+## Frequently asked questions
+
+**Can I replace a texture in a YTD file?**
+
+Open a copy of the legacy PC file and select the texture to replace. The editor also supports YDD, YDR, YFT and YPT containers.
+
+**How do I export textures for an image editor?**
+
+Choose PNG to preserve transparency. Use batch conversion to export a whole list to PNG, DDS, JPG or WebP.
+
+**Related projects** · [Unique Scanner](https://github.com/ArshiaRahnama/Unique_Scanner) · [Unique UI](https://github.com/ArshiaRahnama/Unique-UI)
 
 ## 💛 Enjoying it?
 
